@@ -182,9 +182,18 @@
         <p class="section-label"><span>03 / Selected work</span><span class="line"></span></p>
         <div class="section-head">
           <h2 id="projects-title">Practical work. <em>Reliable operations.</em></h2>
-          <p>Selected contributions across monitoring, automation, backups, and Linux fleet operations.</p>
+          <p>A hands-on DevOps project, plus selected contributions across monitoring, automation, backups, and Linux fleet operations.</p>
         </div>
         <div class="project-grid">
+          <article class="project-card project-featured">
+            <p class="card-label"><span>DevOps project · Open source</span><span class="project-icon" aria-hidden="true">⇄</span></p>
+            <h3>Notification service: CI/CD to Kubernetes with GitOps</h3>
+            <p>A Laravel API that sends WhatsApp template messages, used to run an application end to end. A GitLab pipeline tests the code, builds PHP-FPM and nginx images tagged by commit, deploys a Docker Compose test stack with a health check, and releases to k3s through ArgoCD.</p>
+            <p>On Kubernetes: CPU autoscaling, default-deny network policies, and a <code>pg_dump</code> CronJob every 6 hours that checks each dump and keeps the newest 8.</p>
+            <p class="project-result"><strong>0 / 311</strong><span>requests dropped during a rollout after adding graceful shutdown (1 / 203 before)</span></p>
+            <ul class="chips" aria-label="Technologies"><li>GitLab CI</li><li>Docker</li><li>k3s</li><li>ArgoCD</li><li>Kustomize</li><li>PostgreSQL</li></ul>
+            <a class="project-link" href="https://github.com/rabimahato38/notification-service" target="_blank" rel="noopener noreferrer">View repository on GitHub <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+          </article>
           <article class="project-card">
             <p class="card-label"><span>Observability · Innoworq</span><span class="project-icon" aria-hidden="true">⌁</span></p>
             <h3>Proactive monitoring for an 80+ server fleet</h3>

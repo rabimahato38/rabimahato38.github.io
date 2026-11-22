@@ -408,3 +408,9 @@ h3 { font-size: 1.125rem; line-height: 1.35; font-weight: 700; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .contact-social { flex-wrap: wrap; column-gap: 24px; row-gap: 0; }
 .contact-social a[href^="mailto:"] { font-family: var(--mono); font-weight: 500; overflow-wrap: anywhere; }
+
+/* ---------- Featured project ---------- */
+.project-featured { grid-column: 1 / -1; }
+.project-featured > p:not(.card-label, .project-result) { max-width: 70ch; }
+.project-featured > p:not(.card-label, .project-result) + p:not(.project-result) { margin-top: 10px; }
+.project-card code { font: 0.875em var(--mono); color: var(--text); }
