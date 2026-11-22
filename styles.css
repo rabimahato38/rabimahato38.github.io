@@ -403,3 +403,8 @@ h3 { font-size: 1.125rem; line-height: 1.35; font-weight: 700; }
 
 /* ---------- 404 page ---------- */
 .not-found-title { margin: 24px 0 16px; font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.1; letter-spacing: -0.04em; font-weight: 700; }
+
+/* ---------- Contact actions ---------- */
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.contact-social { flex-wrap: wrap; column-gap: 24px; row-gap: 0; }
+.contact-social a[href^="mailto:"] { font-family: var(--mono); font-weight: 500; overflow-wrap: anywhere; }
